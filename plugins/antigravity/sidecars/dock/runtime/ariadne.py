@@ -10104,9 +10104,7 @@ def deployed_copies(repo: Path) -> list[dict]:
         add("mirror", mirror, False, deployed_runtime_version(mirror))
     for path, global_ in (
         (repo / ".agents" / "skills" / "ariadne" / "SKILL.md", False),
-        (repo / ".claude" / "skills" / "ariadne" / "SKILL.md", False),
         (Path.home() / ".agents" / "skills" / "ariadne" / "SKILL.md", True),
-        (Path.home() / ".claude" / "skills" / "ariadne" / "SKILL.md", True),
     ):
         if path.is_file():
             add("skill", path, global_, skill_runtime_version(path))

@@ -843,6 +843,6 @@ Refresh the copies a consumer runs with one command, from the ariadne checkout:
 
 ```sh
 npm run sync -- ../that-repo            # its scripts/ariadne.py + .agents skill copy
-npm run sync -- ../that-repo --global   # also ~/.agents and ~/.claude skill copies
+npm run sync -- ../that-repo --global   # also ~/.agents skill copy
 npm run sync -- ../that-repo --check    # report only; exit 1 when a copy is behind
 ```
