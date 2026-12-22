@@ -10,6 +10,8 @@ Nobody edited `SettingsScreen.kt` or `strings.xml`, so `git diff` won't warn you
 
 > **Status:** Standalone Android Alpha (`v0.23.0-alpha`) · Local-only CLI + offline HTML viewer + live plugins for [DeepSeek Harness (DSH)](plugins/dsh/) and [Antigravity](plugins/antigravity/) · Core CLI requires only Git and Python 3.11+ (no Node.js, Android SDK, account, or cloud service).
 
+![Ariadne Changes view showing a 7-to-30-day Kotlin edit linked to the unchanged Settings wording and an open owner question](docs/images/changes-review.png)
+
 ---
 
 ## How it works
@@ -88,9 +90,14 @@ cd ariadne-review
 Open `demo.html` directly in any browser (e.g., `open demo.html` on macOS or `xdg-open demo.html` on Linux).
 
 Inside the demo, look at three things:
-1. **Changes** — The edit from `7` to `30` days in `DownloadCleaner.kt` pulls in the unchanged Settings screen wording (`"Downloads expire after 7 days."`), its `strings.xml` / `values-es/strings.xml` resources, and the open owner decision (`D-001`). Click **Copy check** to see the grounded prompt generated for a coding agent.
-2. **Tasks** — An example completed report (`R-001`) showing how Ariadne separates automated checks (unit tests passed) from remaining manual QA (confirming the wording on a phone).
-3. **Findings** — A disputed issue (`F-001`) whose proposed fix would break warm offline replays. Notice that Ariadne offers **Copy investigation** (with the objection included) rather than blindly telling an agent to delete the cache.
+1. **Changes** *(shown above)* — The edit from `7` to `30` days in `DownloadCleaner.kt` pulls in the unchanged Settings screen wording (`"Downloads expire after 7 days."`), its `strings.xml` / `values-es/strings.xml` resources, and the open owner decision (`D-001`). Click **Copy check** to see the grounded prompt generated for a coding agent.
+2. **Tasks** — An example completed report (`R-001`) showing how Ariadne separates automated checks (unit tests passed) from remaining manual QA (confirming the wording on a phone):
+
+   ![Ariadne Tasks view showing unit tests passed separately from pending manual phone QA](docs/images/tasks-example.png)
+
+3. **Findings** — A disputed issue (`F-001`) whose proposed fix would break warm offline replays. Notice that Ariadne offers **Copy investigation** (with the objection included) alongside the anchored code excerpt rather than blindly telling an agent to delete the cache:
+
+   ![Ariadne Findings view showing a disputed finding with Copy investigation and an inline code excerpt](docs/images/findings-disputed.png)
 
 ### Option 2: Run the CLI hands-on with the companion Android demo repo
 
