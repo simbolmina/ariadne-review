@@ -1,0 +1,14 @@
+{
+  "name": "ariadne",
+  "displayName": "Ariadne",
+  "version": "0.23.0",
+  "description": "Map codebase subsystems into anchored behavior nodes under system/, reconcile them when behavior changes, and review impact in a live auxiliary pane.",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/simbolmina/ariadne-review",
+  "repository": "https://github.com/simbolmina/ariadne-review",
+  "suggestedPrompts": [
+    "Map a new subsystem into anchored behavior nodes under system/",
+    "Reconcile system/ after my recent changes and run ariadne verify",
+    "Check ariadne impact and lint for any stale anchors or missing claims"
+  ]
+}

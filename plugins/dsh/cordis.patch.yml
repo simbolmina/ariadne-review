@@ -1,0 +1,7 @@
+# Ariadne reads the workspace of the active session, so no repository is
+# configured here. Open the tab from a session in a repository that owns a
+# `system/` model directory. The host runs its own bundled runtime, never code
+# from that repository.
+- insert:
+    - id: ariadne
+      name: 'dsh-plugin-ariadne'

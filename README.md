@@ -8,7 +8,7 @@ Nobody edited `SettingsScreen.kt` or `strings.xml`, so `git diff` won't warn you
 
 **Ariadne brings that unchanged sentence back into your code review.**
 
-> **Status:** Standalone Android Alpha (`v0.23.0-alpha`) · Local-only CLI + offline HTML viewer · Requires only Git and Python 3.11+ (no Node.js, Android SDK, account, or cloud service).
+> **Status:** Standalone Android Alpha (`v0.23.0-alpha`) · Local-only CLI + offline HTML viewer + live plugins for [DeepSeek Harness (DSH)](plugins/dsh/) and [Antigravity](plugins/antigravity/) · Core CLI requires only Git and Python 3.11+ (no Node.js, Android SDK, account, or cloud service).
 
 ---
 
@@ -204,10 +204,25 @@ This release is intentionally narrow so the core review loop can be tested on re
 
 ---
 
+## Live plugins (DeepSeek Harness & Antigravity)
+
+If you use **DeepSeek Harness (DSH)** or **Google Antigravity**, this repository also ships ready-to-install live sidebar/pane plugins with the full five-tab viewer (**Changes**, **Tasks**, **Behavior**, **Decisions**, **Findings**) and in-pane disposition controls:
+
+| Plugin | Location | What it adds |
+|---|---|---|
+| **DeepSeek Harness (DSH)** | [`plugins/dsh/`](plugins/dsh/README.md) | Live right-sidebar tab (`Ctrl+Alt+A` / `Cmd+Alt+A`), prebuilt host & client bundles, and bundled `ariadne.py` runtime |
+| **Antigravity** | [`plugins/antigravity/`](plugins/antigravity/README.md) | Live auxiliary sidecar pane, `ariadne` agent skill (`SKILL.md`), repository rules (`AGENTS.md`), and bundled `ariadne.py` runtime |
+
+Both plugins follow the trust boundary of the standalone tool: they execute only their own bundled `ariadne.py` runtime against `system/` YAML data and never run scripts from the opened repository.
+
+---
+
 ## Documentation & related links
 
 - **[One-page workflow guide](docs/guide.md)** — Day 1 setup through everyday changes and formal task reports.
 - **[Agent instructions](docs/agent-instructions.md)** — Short, copy-pasteable contract to give any coding agent working in a mapped repo.
+- **[DeepSeek Harness plugin](plugins/dsh/README.md)** — Live right-sidebar tab for DSH.
+- **[Antigravity plugin](plugins/antigravity/README.md)** — Live auxiliary pane, skill, and rules for Antigravity.
 - **[Companion Android demo repo (`ariadne-demo-android`)](https://github.com/simbolmina/ariadne-demo-android)** — Small fictional Kotlin app pre-wired with a `system/` map for a 5-minute hands-on trial.
 
 ---
