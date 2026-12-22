@@ -1,0 +1,1 @@
+"""Standalone Ariadne CLI package."""

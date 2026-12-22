@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ariadne-review"
+version = "0.23.0"
+description = "Behavioral map and local offline change-review viewer for Android repositories."
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = [
+    "PyYAML>=6.0",
+]
+
+[project.scripts]
+ariadne = "ariadne_pkg.cli:main"
+
+[tool.setuptools]
+packages = ["ariadne_pkg"]
+
+[tool.setuptools.package-data]
+ariadne_pkg = ["viewer.js", "guide.md", "agent-instructions.md"]
